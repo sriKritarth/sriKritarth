@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1f35,100:316B7F&height=130&section=header&text=Kritarth%20Srivastava&fontSize=42&fontColor=ffffff&fontAlignY=62&animation=fadeIn" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=60A5FA&center=true&vCenter=true&width=680&lines=Backend+Systems+%26+Node.js+Engineer;AI%2FML+%26+Generative+AI+Developer;Agentic+AI+%7C+LangGraph+%7C+RAG+Pipelines;B.Tech+CSE+%2727+%7C+300%2B+DSA+Problems+Solved)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=60A5FA&center=true&vCenter=true&width=680&lines=Software+Engineer+%26+Backend+Developer;AI%2FML+%26+Generative+AI+Developer;Agentic+AI+%7C+LangGraph+%7C+RAG+Pipelines;B.Tech+CSE+%2727+%7C+300%2B+DSA+Problems+Solved)](https://git.io/typing-svg)
 
 <br/>
 
