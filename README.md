@@ -95,7 +95,7 @@ I'm a **Computer Science undergraduate** (`B.Tech, MAKAUT '27`, CGPA `8.25/10`) 
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=sriKritarth&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sriKritarth&theme=tokyo-night&hide_border=true&area=true)](https://github.com/sriKritarth)
+[![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sriKritarth&theme=tokyonight)](https://github.com/sriKritarth)
 
 </div>
 
